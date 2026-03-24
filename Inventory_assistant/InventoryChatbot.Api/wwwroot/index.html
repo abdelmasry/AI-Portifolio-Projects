@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inventory Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <div class="logo-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 8V21H3V8M1 3H23V8H1V3ZM10 12H14" />
+                </svg>
+            </div>
+            Inventory Assistant
+        </h1>
+            <div class="status">
+                <div class="status-indicator"></div>
+                <span>System Online</span>
+            </div>
+    </header>
+
+    <div id="chat">
+        <div class="msg assistant">
+            <div class="content">
+                <div class="welcome">
+                    <p>Hello! I'm your Inventory Intelligence Assistant. I can help you with:</p>
+                    <ul>
+                        Real-time inventory tracking and analytics
+                    </ul>
+                </div>
+
+                <div class="quick-actions">
+                    <div class="quick-btn">How many assets do I have?</div>
+                    <div class="quick-btn">How many assets by site?</div>
+                    <div class="quick-btn">Which vendor supplied the most assets?</div>
+                    <div class="quick-btn">What is the total billed amount for the last quarter?</div>
+                </div>
+
+                <p style="margin-top: 1.5rem; color: var(--text-muted); font-size: 0.9rem;">Try asking: <em>"What is the
+                        total value of assets per site?"</em> or <em>"How many assets were purchased this year?"</em>
+                </p>
+            </div>
+            <div class="meta">
+                <div class="time">System Ready</div>
+                <div>Inventory Assistant</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="input-container">
+        <form id="form">
+            <input id="input" type="text" placeholder="Ask about your inventory..." autocomplete="on">
+            <button type="submit" id="send">Query</button>
+        </form>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
